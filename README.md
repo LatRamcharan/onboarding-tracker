@@ -12,3 +12,9 @@ Identifies employees with incomplete onboarding after more than seven days since
 - The data is invented.
 - New employee records are not saved after refreshing the page.
 
+## What it looks like when it works
+
+- Follow-up needed: Casey (20 days since hire)
+- Follow-up needed: Alex (12 days since hire)
+
+2 employees need follow-up.
